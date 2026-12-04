@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salaana Singh Sampang</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#home">Salaana Singh Sampang</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <button type="button" class="theme" id="theme" aria-label="Switch theme" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg>
+      </button>
+    </nav>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section class="view" id="v-home">
+  <div class="hero">
+    <canvas id="terrain" aria-hidden="true"></canvas>
+    <canvas id="flow" aria-hidden="true"></canvas>
+    <div class="wrap hero-in">
+      <div>
+        <p class="eyebrow">Environment &middot; Data &middot; Development</p>
+        <h1>Researching environmental challenges. Making evidence useful.</h1>
+        <p class="lede">Environmental Engineering student at Seoul National University of Science and Technology, using environmental data, spatial analysis and research to support evidence-based decisions for sustainable development.</p>
+        <p class="now"><span>I work on</span> <b id="now-word">nitrogen flows</b></p>
+        <div class="cta">
+          <a class="btn primary" href="#work">Explore my work</a>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="portrait-wrap">
+        <img class="portrait" src="images/salaana.jpg" alt="Portrait of Salaana Singh Sampang" width="250" height="321">
+      </div>
+    </div>
+    <button type="button" class="scroll" id="scroll-down" aria-label="Scroll to content"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+  </div>
+
+  <div class="wrap">
+    <div class="section" id="selected">
+      <div class="section-head">
+        <div><h2>Selected work</h2><p>Five projects. Select one for the method, findings and an interactive look at the results.</p></div>
+        <div class="arrows">
+          <button type="button" id="rail-prev" aria-label="Previous projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+          <button type="button" id="rail-next" aria-label="Next projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="rail" id="rail" tabindex="0" aria-label="Selected projects"></div>
+    </div>
+
+    <div class="section">
+      <div class="section-head"><div><h2>Beyond research</h2><p>Programmes and collaborations where evidence meets people.</p></div><a href="#experience">All experience &rarr;</a></div>
+      <div class="beyond">
+        <a class="bcard" href="#experience" style="text-decoration:none"><span class="tag">2026</span><b>Youth Ambassador</b><span>Global Green Growth Week, Global Green Growth Institute</span></a>
+        <a class="bcard" href="#experience" style="text-decoration:none"><span class="tag">2026</span><b>Co-Chair, English Committee</b><span>UN Youth Environmental Conference, WFUNA Seoul</span></a>
+        <a class="bcard" href="#experience" style="text-decoration:none"><span class="tag">2025</span><b>Nepal&ndash;Germany project</b><span>School sanitation with Engineers Without Borders</span></a>
+        <a class="bcard" href="#experience" style="text-decoration:none"><span class="tag">2023</span><b>UNOSD Youth SDGs Camp</b><span>Selected participant in a youth SDG programme</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="cta-band">
+    <div class="wrap">
+      <h2>Open to research, sustainability and development opportunities.</h2>
+      <a class="btn primary" href="#contact">Say hello</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="view" id="v-about">
+  <div class="wrap page">
+    <p class="eyebrow">About</p>
+    <h1 class="page-title">Where environmental data, spatial analysis and real communities meet.</h1>
+    <div class="two">
+      <div>
+        <p>I am studying Environmental Engineering at Seoul National University of Science and Technology (SeoulTech) in Seoul, and I graduate in February 2027. I come from Nepal, and much of my research looks at water and environmental questions in South Asia.</p>
+        <p>Through research on water quality, nitrogen flows and material circulation, I have learned to approach environmental challenges with data and clear evidence. My capstone thesis designs decentralised water supply for Nepal&rsquo;s Karnali Province. At Zhejiang University I modelled food supply chain losses and nitrogen emissions across South Asia, and I assessed water quality in the Bagmati River Basin.</p>
+        <p>What drives me is making science useful beyond the lab. I co-chaired the UN Youth Environmental Conference with WFUNA Seoul, worked across borders with Engineers Without Borders, and took part in UN SDG youth programmes. These taught me how to bring different people together around climate action and sustainable development.</p>
+        <p>I want to apply data-driven and interdisciplinary approaches to climate, energy transition and green growth work, and to contribute to organisations that turn research into action.</p>
+        <h2 style="font-size:28px;margin-top:40px">Journey so far</h2>
+        <ul class="timeline">
+          <li><b>January 2023</b>Associate of Arts in Korean Studies, Silla University</li>
+          <li><b>2023</b>UNOSD Youth SDGs Summer Camp</li>
+          <li><b>September 2024 &ndash; January 2025</b>Student researcher, Environmental Modelling Lab: Bagmati water quality</li>
+          <li><b>February &ndash; May 2025</b>Nepal&ndash;Germany sanitation project, Engineers Without Borders</li>
+          <li><b>June &ndash; August 2025</b>GRIPS research internship, Zhejiang University</li>
+          <li><b>March 2026 &ndash; present</b>Capstone thesis: Karnali water infrastructure</li>
+          <li><b>April &ndash; August 2026</b>Co-Chair, UN Youth Environmental Conference, WFUNA Seoul</li>
+          <li><b>October 2026</b>Youth Ambassador, Global Green Growth Week</li>
+          <li><b>February 2027</b>B.Sc. Environmental Engineering (expected)</li>
+        </ul>
+      </div>
+      <ul class="side-list">
+        <li><b>Education</b>B.Sc. Environmental Engineering, SeoulTech (expected February 2027)<br>A.A. Korean Studies, Silla University (2023)</li>
+        <li><b>Honours</b>Global Korea Scholarship (GKS)<br>GRIPS 2025, funded research programme</li>
+        <li><b>Research interests</b>Water resources and GIS<br>Environmental data and scenario modelling<br>Circular economy and resource recovery<br>Evidence for sustainable development</li>
+        <li><b>Places</b>Nepal &middot; South Korea &middot; China</li>
+        <li><b>Languages</b>English, Nepali (native)<br>Korean (TOPIK Level 4)<br>Hindi (conversational)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="view" id="v-work">
+  <div class="wrap page">
+    <p class="eyebrow">Research &amp; projects</p>
+    <h1 class="page-title">Work</h1>
+    <p class="page-intro">Filter by topic, then open a project for its method, findings, limits and an interactive look at the results.</p>
+    <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="grid" id="work-grid"></div>
+  </div>
+</section>
+
+<!-- PROJECT: GRIPS -->
+<section class="view" id="v-grips">
+  <div class="wrap page">
+    <p class="crumb"><a href="#work">Work</a> / Environmental data &amp; modelling</p>
+    <p class="eyebrow">Research &middot; Scenario modelling &middot; Nitrogen</p>
+    <h1 class="page-title">Food supply chain losses and nitrogen emissions in South Asia</h1>
+    <p class="page-intro">A scenario-based analysis of how losses along the food chain turn into nitrogen emissions, and how policy could change them by 2030.</p>
+    <div class="meta"><span><b>Role</b> Research Intern</span><span><b>Programme</b> GRIPS 2025</span><span><b>Where</b> Zhejiang University, China</span><span><b>Period</b> June &ndash; August 2025</span></div>
+    <div class="jump" role="navigation" aria-label="On this page"></div>
+
+    <div class="proj-body">
+      <div>
+        <div class="block"><h2>Question</h2><p>How much nitrogen is lost through food waste at each stage of the supply chain in South Asia, and how would policy interventions change those emissions by 2030?</p></div>
+        <div class="widget">
+          <h3>Three pathways to 2030</h3>
+          <p class="sub">Select a scenario to see what it represents.</p>
+          <div class="seg" id="scen-seg" role="group" aria-label="Scenario">
+            <button type="button" data-s="bau" aria-pressed="true">Business-as-Usual</button>
+            <button type="button" data-s="policy" aria-pressed="false">Policy Intervention</button>
+            <button type="button" data-s="sdg" aria-pressed="false">SDG 12.3</button>
+          </div>
+          <p class="scen" id="scen-text" aria-live="polite">Business-as-Usual: food loss and nitrogen emissions follow current trends through 2030, which gives the baseline to compare against.</p>
+        </div>
+        <div class="block"><h2>Method</h2><ul>
+          <li>Used the Coupled Human and Natural Systems (CHANS) framework for eight South Asian countries.</li>
+          <li>Collected, cleaned and integrated multi-source datasets from FAO, UNEP, IPCC, the World Bank and the UN Population Division.</li>
+          <li>Developed Business-as-Usual, Policy Intervention and SDG 12.3 scenarios through 2030.</li>
+          <li>Quantified nitrogen losses from food waste across production, storage, processing, transport, retail and consumer stages using established emission factors.</li>
+        </ul></div>
+        <div class="block"><h2>Data and tools</h2><div class="chips"><span>Python (Pandas, Matplotlib)</span><span>Microsoft Excel</span><span>FAO, UNEP, IPCC</span><span>World Bank</span><span>UN Population Division</span></div></div>
+        <div class="block"><h2>Findings</h2><ul>
+          <li>Identified the major food loss and nitrogen emission hotspots across the region.</li>
+          <li>Consumer-level food waste contributed approximately 25% of regional nitrogen emissions.</li>
+          <li>SDG-aligned interventions could substantially reduce future environmental impacts.</li>
+        </ul></div>
+        <div class="block"><h2>Outputs</h2><p>A technical report and a research poster with policy recommendations for sustainable food systems, resource management and environmental decision-making.</p></div>
+        <div class="block"><h2>Limitations</h2><p class="limits">The results rest on secondary data from international databases and on published emission factors, so they inherit the gaps and assumptions in those sources. The scenarios describe possible pathways to 2030, not forecasts.</p></div>
+        <p><a class="btn" href="https://github.com/salaana/South-Asia-Nitrogen-CHANS-GRIPS-2025">View project on GitHub</a></p>
+      </div>
+      <aside class="sticky-side">
+        <div class="facts">
+          <div class="fact"><b>8</b><span>South Asian countries</span></div>
+          <div class="fact"><b>3</b><span>scenarios to 2030</span></div>
+          <div class="fact"><b>~25%</b><span>of nitrogen emissions from consumer-level waste</span></div>
+          <div class="fact"><b>6</b><span>supply chain stages quantified</span></div>
+        </div>
+        <figure class="figure"><button type="button" data-zoom="images/grips-poster.jpg" aria-label="Open the research poster full size"><img src="images/grips-poster.jpg" alt="Research poster: Modeling food supply chain losses and nitrogen impacts in South Asia, a CHANS-based scenario approach from farm to table" width="1100" height="2472" loading="lazy"></button><figcaption>Research poster. Select to enlarge.</figcaption></figure>
+      </aside>
+    </div>
+    <div class="next"><a href="#work">&larr; All projects</a><a href="#karnali">Next: Karnali water infrastructure &rarr;</a></div>
+    <p class="kbd">Tip: press <kbd>&larr;</kbd> <kbd>&rarr;</kbd> to move between projects.</p>
+  </div>
+</section>
+
+<!-- PROJECT: KARNALI -->
+<section class="view" id="v-karnali">
+  <div class="wrap page">
+    <p class="crumb"><a href="#work">Work</a> / Water resources &amp; GIS</p>
+    <p class="eyebrow">Water resources &middot; GIS &middot; Spatial decision support</p>
+    <h1 class="page-title">Decentralised community water infrastructure in Karnali, Nepal</h1>
+    <p class="page-intro">A province-wide suitability model that assigns a preliminary water supply option to each location, followed by a design for one settlement.</p>
+    <div class="meta"><span><b>Type</b> Capstone thesis</span><span><b>Where</b> Environmental Modelling Lab, SeoulTech</span><span><b>Period</b> March 2026 &ndash; present</span></div>
+    <div class="jump" role="navigation" aria-label="On this page"></div>
+
+    <div class="proj-body">
+      <div>
+        <div class="block"><h2>Question</h2><p>Where in Karnali Province can decentralised community water supply be sited, and which supply option suits each location?</p></div>
+        <div class="widget">
+          <h3>Which supply option fits the land?</h3>
+          <p class="sub">Share of the valid area assigned to each class by the rule-based raster classification.</p>
+          <div class="mrow"><span>Solar pumping</span><div class="track"><i id="k-solar"></i></div><b>29.06%</b></div>
+          <div class="mrow"><span>Gravity-fed</span><div class="track"><i class="alt" id="k-grav"></i></div><b>13.35%</b></div>
+          <p class="note">The remaining area falls in the other classes (point source or exclusion). At Rekcha the village sits 34 m above the candidate intake, so gravity supply from that source is not feasible and a two-stage solar pumping and gravity design was proposed.</p>
+        </div>
+        <div class="block"><h2>Method</h2><ul>
+          <li>Built a province-wide suitability model in QGIS with the Analytic Hierarchy Process (AHP), weighting four criteria: river distance, slope, elevation and land cover.</li>
+          <li>Applied a NASA landslide susceptibility mask to exclude the most hazard-prone areas.</li>
+          <li>Designed a rule-based raster classification that assigned a preliminary supply option (gravity-fed, solar pumping, point source or exclusion) to each cell.</li>
+          <li>Assessed one settlement, Rekcha in Chaukune Rural Municipality, with a DEM and satellite imagery.</li>
+          <li>Proposed a preliminary two-stage solar pumping and gravity design, with reference to Nepal DWSSM guidance, and estimated pump power and PV array size.</li>
+        </ul></div>
+        <div class="block"><h2>Data and tools</h2><div class="chips"><span>QGIS</span><span>GRASS GIS</span><span>SAGA GIS</span><span>SRTM</span><span>NASADEM</span><span>HydroRIVERS</span><span>MODIS</span><span>WorldPop</span></div></div>
+        <div class="block"><h2>Findings</h2><ul>
+          <li>The AHP weighting passed its consistency check, with a consistency ratio of 0.4%.</li>
+          <li>29.06% of the valid area falls in the solar pumping class and 13.35% in the gravity-fed class.</li>
+          <li>At Rekcha the village sits 34 m above the candidate intake, so gravity supply from that source is not feasible.</li>
+          <li>The proposed solar pumping and gravity design has an 82 m lift, 48 m static head and 92 m total dynamic head.</li>
+        </ul></div>
+        <div class="block"><h2>Outputs</h2><p>Suitability maps, weighted spatial criteria, a preliminary supply-option classification, a settlement-scale assessment, a research poster and the thesis.</p></div>
+        <div class="block"><h2>Limitations</h2><p class="limits">This is a preliminary screening built on open global datasets at 30 m resolution. The settlement design uses a DEM and satellite imagery, so site conditions would need a field survey before any construction decision.</p></div>
+        <p><a class="btn" href="https://github.com/salaana/Karnali-Decentralized-Water-Supply-GIS">View project on GitHub</a></p>
+      </div>
+      <aside class="sticky-side">
+        <div class="facts">
+          <div class="fact"><b>30 m</b><span>raster resolution</span></div>
+          <div class="fact"><b>4</b><span>weighted criteria plus a hazard mask</span></div>
+          <div class="fact"><b>0.4%</b><span>AHP consistency ratio</span></div>
+          <div class="fact"><b>92 m</b><span>total dynamic head at Rekcha</span></div>
+        </div>
+        <figure class="figure"><button type="button" data-zoom="images/karnali-poster.jpg" aria-label="Open the research poster full size"><img src="images/karnali-poster.jpg" alt="Research poster: Spatial multi-criteria suitability assessment and water supply system siting for decentralised infrastructure in complex mountainous terrain, a case study in Karnali Province, Nepal" width="765" height="990" loading="lazy"></button><figcaption>Research poster. Select to enlarge.</figcaption></figure>
+      </aside>
+    </div>
+    <div class="next"><a href="#grips">&larr; Previous: Nitrogen emissions</a><a href="#coffee-mfa">Next: Coffee grounds material flow &rarr;</a></div>
+    <p class="kbd">Tip: press <kbd>&larr;</kbd> <kbd>&rarr;</kbd> to move between projects.</p>
+  </div>
+</section>
+
+<!-- PROJECT: COFFEE -->
+<section class="view" id="v-coffee-mfa">
+  <div class="wrap page">
+    <p class="crumb"><a href="#work">Work</a> / Circular economy &amp; resource management</p>
+    <p class="eyebrow">Circular economy &middot; Material flow analysis &middot; Seoul</p>
+    <h1 class="page-title">Material flow analysis of spent coffee grounds in Gangnam, Seoul</h1>
+    <p class="page-intro">A mass-balanced model of where coffee grounds from cafés end up, and how much more circular the system could become.</p>
+    <div class="meta"><span><b>Type</b> Team project</span><span><b>Course</b> Energy and Resource Engineering, SeoulTech</span><span><b>Where</b> Gangnam District, Seoul</span></div>
+    <div class="jump" role="navigation" aria-label="On this page"></div>
+
+    <div class="proj-body">
+      <div>
+        <div class="block"><h2>Question</h2><p>How much spent coffee grounds do Gangnam cafés generate, where does it go, and how would higher participation in the recycling programme change urban resource circulation?</p></div>
+        <div class="widget" id="w-coffee">
+          <h3>What higher participation changes</h3>
+          <p class="sub">Switch between the two modelled scenarios.</p>
+          <div class="seg" role="group" aria-label="Participation scenario">
+            <button type="button" data-part="42.8" data-circ="25.3" aria-pressed="true">Current participation</button>
+            <button type="button" data-part="80" data-circ="73.9" aria-pressed="false">Target participation</button>
+          </div>
+          <div class="mrow"><span>Participation</span><div class="track"><i id="c-part"></i></div><b id="c-part-n" data-v="0">42.8%</b></div>
+          <div class="mrow"><span>Circularity rate</span><div class="track"><i id="c-circ"></i></div><b id="c-circ-n" data-v="0">25.3%</b></div>
+          <p class="note">These are the two scenarios in the model, not a continuous curve between them.</p>
+        </div>
+        <div class="block"><h2>Method</h2><ul>
+          <li>Quantified annual material flows from coffee bean consumption to final disposal across cafés in Gangnam District.</li>
+          <li>Built a STAN-based Sankey model of bean inflows, spent coffee ground generation, recycling, incineration and landfill pathways, keeping the mass balance.</li>
+          <li>Combined government datasets, field surveys and literature to estimate bean consumption, waste generation and resource recovery where official statistics were unavailable.</li>
+          <li>Ran scenario and sensitivity analyses on participation in the recycling programme.</li>
+        </ul></div>
+        <div class="block"><h2>Data and tools</h2><div class="chips"><span>STAN</span><span>Sankey modelling</span><span>Government datasets</span><span>Field surveys</span><span>Sensitivity analysis</span></div></div>
+        <div class="block"><h2>Findings</h2><ul>
+          <li>Raising programme participation from 42.8% to 80% could lift the circularity rate from 25.3% to 73.9%, while cutting waste sent to incineration and landfill.</li>
+          <li>Operational barriers to participation have direct consequences for municipal waste management efficiency.</li>
+        </ul></div>
+        <div class="block"><h2>Recommendations</h2><p>Centralised collection, participation incentives, biochar production, shared drying hubs and AI- or IoT-enabled waste tracking, to strengthen the urban circular economy.</p></div>
+        <div class="block"><h2>Limitations</h2><p class="limits">Where official statistics were missing, consumption and waste generation were estimated from field surveys and literature, so the figures carry uncertainty. The scenario and sensitivity analyses are there to show how much that uncertainty matters.</p></div>
+        <p><a class="btn" href="https://github.com/salaana/Coffee-MFA-Gangnam">View project on GitHub</a></p>
+      </div>
+      <aside class="sticky-side">
+        <div class="facts">
+          <div class="fact sm"><b>42.8% &rarr; 80%</b><span>programme participation tested</span></div>
+          <div class="fact sm"><b>25.3% &rarr; 73.9%</b><span>circularity rate</span></div>
+        </div>
+        <figure class="figure"><button type="button" data-zoom="images/coffee-sankey.jpg" aria-label="Open the flow diagram full size"><img src="images/coffee-sankey.jpg" alt="STAN material flow diagram of spent coffee grounds in Gangnam District, from imports through cafés to recycling, incineration and landfill" width="1152" height="525" loading="lazy"></button><figcaption>STAN material flow model for Gangnam District. Select to enlarge.</figcaption></figure>
+      </aside>
+    </div>
+    <div class="next"><a href="#karnali">&larr; Previous: Karnali</a><a href="#bagmati">Next: Bagmati water quality &rarr;</a></div>
+    <p class="kbd">Tip: press <kbd>&larr;</kbd> <kbd>&rarr;</kbd> to move between projects.</p>
+  </div>
+</section>
+
+<!-- PROJECT: BAGMATI -->
+<section class="view" id="v-bagmati">
+  <div class="wrap page">
+    <p class="crumb"><a href="#work">Work</a> / Water resources &amp; GIS</p>
+    <p class="eyebrow">Water resources &middot; Monitoring &middot; GIS</p>
+    <h1 class="page-title">Spatial water quality assessment of the Bagmati River Basin, Nepal</h1>
+    <p class="page-intro">Monitoring data combined with GIS analysis to show where the river degrades and why.</p>
+    <div class="meta"><span><b>Role</b> Student Researcher</span><span><b>Where</b> Environmental Modelling Lab, SeoulTech</span><span><b>Period</b> September 2024 &ndash; January 2025</span></div>
+    <div class="jump" role="navigation" aria-label="On this page"></div>
+
+    <div class="proj-body">
+      <div>
+        <div class="block"><h2>Question</h2><p>How does water quality change along the Bagmati River Basin, where are the pollution hotspots, and what is driving them?</p></div>
+        <div class="widget">
+          <h3>Map explorer</h3>
+          <p class="sub">Pick a parameter to see its interpolated map of the Kathmandu Valley study area.</p>
+          <div class="mapview">
+            <div class="mapframe" id="mapframe" role="img" aria-label="pH map"></div>
+            <div>
+              <div class="seg" id="map-seg" role="group" aria-label="Parameter">
+                <button type="button" data-m="ph" aria-pressed="true">pH</button>
+                <button type="button" data-m="ec" aria-pressed="false">EC</button>
+                <button type="button" data-m="tds" aria-pressed="false">TDS</button>
+                <button type="button" data-m="toc" aria-pressed="false">TOC</button>
+                <button type="button" data-m="no3" aria-pressed="false">Nitrate</button>
+                <button type="button" data-m="cod" aria-pressed="false">COD</button>
+              </div>
+              <p id="map-text" aria-live="polite">pH: acidity and alkalinity of the river water, interpolated between stations.</p>
+              <p class="note">Each map uses its own colour legend, shown in the full figure.</p>
+              <button type="button" class="chip-btn" data-zoom="images/bagmati-maps.jpg"><img src="images/bagmati-maps.jpg" alt="" style="display:none">See all six maps</button>
+            </div>
+          </div>
+        </div>
+        <div class="block"><h2>Method</h2><ul>
+          <li>Processed and standardised multi-parameter water quality datasets (DO, BOD, COD, pH, EC, TDS, TOC and NH&#8324;-N) against national water quality standards.</li>
+          <li>Calculated the Water Quality Index (WQI) with the Weighted Arithmetic Method to rate overall river health across monitoring stations.</li>
+          <li>Built pollution maps in ArcGIS Pro and QGIS using Inverse Distance Weighting (IDW) interpolation to identify spatial hotspots.</li>
+          <li>Analysed how urbanisation and wastewater discharge relate to changing water quality, using statistical and spatial interpretation.</li>
+        </ul></div>
+        <div class="block"><h2>Data and tools</h2><div class="chips"><span>ArcGIS Pro</span><span>QGIS</span><span>IDW interpolation</span><span>Weighted Arithmetic WQI</span><span>Excel</span><span>Python</span></div></div>
+        <div class="block"><h2>Findings</h2><ul>
+          <li>Severe degradation downstream, where urban sections exceeded national and WHO guideline values.</li>
+          <li>The main drivers were untreated domestic wastewater, industrial discharge and urban runoff.</li>
+          <li>The findings supported recommendations on ecological restoration, improved wastewater treatment and evidence-based water resource management.</li>
+        </ul></div>
+        <div class="block"><h2>Outputs</h2><p>Interpolated maps for pH, electrical conductivity, total dissolved solids, total organic carbon, nitrate and chemical oxygen demand, plus management recommendations.</p></div>
+        <div class="block"><h2>Limitations</h2><p class="limits">The maps interpolate between a limited number of monitoring stations, so they are indicative away from the sampling points. They describe the period of the available data, not long-term trends.</p></div>
+        <p><a class="btn" href="https://github.com/salaana/Bagmati-Water-Quality-GIS">View project on GitHub</a></p>
+      </div>
+      <aside class="sticky-side">
+        <div class="facts">
+          <div class="fact"><b>8</b><span>water quality parameters</span></div>
+          <div class="fact"><b>6</b><span>interpolated maps</span></div>
+        </div>
+        <figure class="figure"><button type="button" data-zoom="images/bagmati-maps.jpg" aria-label="Open the maps full size"><img src="images/bagmati-maps.jpg" alt="Six IDW maps of the Kathmandu Valley study area showing pH, electrical conductivity, total dissolved solids, total organic carbon, nitrate levels and chemical oxygen demand" width="741" height="700" loading="lazy"></button><figcaption>IDW maps of pH, EC, TDS, TOC, nitrate and COD. Select to enlarge.</figcaption></figure>
+      </aside>
+    </div>
+    <div class="next"><a href="#coffee-mfa">&larr; Previous: Coffee grounds</a><a href="#tea-lead">Next: Lead in tea bags &rarr;</a></div>
+    <p class="kbd">Tip: press <kbd>&larr;</kbd> <kbd>&rarr;</kbd> to move between projects.</p>
+  </div>
+</section>
+
+<!-- PROJECT: TEA -->
+<section class="view" id="v-tea-lead">
+  <div class="wrap page">
+    <p class="crumb"><a href="#work">Work</a> / Environmental analysis &amp; monitoring</p>
+    <p class="eyebrow">Laboratory analysis &middot; ICP-MS &middot; Food safety</p>
+    <h1 class="page-title">Lead in commercial tea bags and the effect of steeping time</h1>
+    <p class="page-intro">A calibrated laboratory study of how much lead is present in tea, and how steeping time changes what reaches the cup.</p>
+    <div class="meta"><span><b>Type</b> Team project</span><span><b>Course</b> Instrumental Analysis, SeoulTech</span></div>
+    <div class="jump" role="navigation" aria-label="On this page"></div>
+
+    <div class="proj-body">
+      <div>
+        <div class="block"><h2>Question</h2><p>How much lead is in four commercially available tea bags and their leaves, and does steeping duration change how much leaches into the infusion?</p></div>
+        <div class="widget" id="w-tea">
+          <h3>Does steeping time matter?</h3>
+          <p class="sub">Relative lead extraction, with long steeping as the baseline.</p>
+          <div class="seg" role="group" aria-label="Steeping time">
+            <button type="button" data-w="100" data-label="Baseline" aria-pressed="true">15&ndash;20 minutes</button>
+            <button type="button" data-w="55" data-label="About 40&ndash;50% lower" aria-pressed="false">2&ndash;3 minutes</button>
+          </div>
+          <div class="mrow"><span>Lead extracted</span><div class="track"><i id="t-bar"></i></div><b id="t-label" style="font-size:14px;text-align:right">Baseline</b></div>
+          <p class="note">The bar is drawn to the reported reduction of about 40&ndash;50% and is an illustration, not a measured value for a single sample.</p>
+        </div>
+        <div class="block"><h2>Method</h2><ul>
+          <li>Designed an experimental protocol with sample digestion, acid pretreatment, filtration, calibration standards and triplicate measurements.</li>
+          <li>Quantified lead (Pb) by ICP-MS in four tea bags and their corresponding tea leaves.</li>
+          <li>Built and validated calibration curves from Pb standards (blank to 100 ppb).</li>
+          <li>Compared short steeping (2 minutes) with long steeping (15 to 20 minutes).</li>
+        </ul></div>
+        <div class="block"><h2>Data and tools</h2><div class="chips"><span>ICP-MS</span><span>Calibration curves</span><span>Laboratory QA/QC</span><span>Statistical interpretation</span></div></div>
+        <div class="block"><h2>Findings</h2><ul>
+          <li>Calibration curves reached R&sup2; values up to 0.9990, with an average analytical error of 0.004%.</li>
+          <li>Measurable Pb was detected in all tea samples, assessed against established food safety standards.</li>
+          <li>Limiting steeping to 2 to 3 minutes reduced lead extraction by approximately 40 to 50%, a practical way for consumers to lower exposure.</li>
+        </ul></div>
+        <div class="block"><h2>Limitations</h2><p class="limits">The study covers four commercial products, so it shows a pattern in a small sample and is not a market-wide estimate.</p></div>
+        <p><a class="btn" href="https://github.com/salaana/Lead-Analysis-in-Commercial-Tea-Bags">View project on GitHub</a></p>
+      </div>
+      <aside class="sticky-side">
+        <div class="facts">
+          <div class="fact"><b>4</b><span>tea products analysed</span></div>
+          <div class="fact"><b>0.9990</b><span>best calibration R&sup2;</span></div>
+          <div class="fact"><b>40&ndash;50%</b><span>less lead extracted with 2 to 3 minute steeping</span></div>
+          <div class="fact"><b>0.004%</b><span>average analytical error</span></div>
+        </div>
+      </aside>
+    </div>
+    <div class="next"><a href="#bagmati">&larr; Previous: Bagmati</a><a href="#work">All projects &rarr;</a></div>
+    <p class="kbd">Tip: press <kbd>&larr;</kbd> to go to the previous project.</p>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="view" id="v-experience">
+  <div class="wrap page">
+    <p class="eyebrow">Experience &amp; engagement</p>
+    <h1 class="page-title">Working with people, not only datasets</h1>
+    <p class="page-intro">International programmes, conferences and collaborations that taught me to listen, coordinate and turn discussion into structured output.</p>
+    <div class="filters xp-filters" id="xp-filters" role="group" aria-label="Filter experience">
+      <button type="button" class="chip-btn" data-x="all" aria-pressed="true">All</button>
+      <button type="button" class="chip-btn" data-x="programme" aria-pressed="false">Programmes</button>
+      <button type="button" class="chip-btn" data-x="research" aria-pressed="false">Research</button>
+      <button type="button" class="chip-btn" data-x="work" aria-pressed="false">Work</button>
+      <button type="button" class="chip-btn" id="xp-open" style="margin-left:auto">Expand all</button>
+    </div>
+    <ul class="xp" id="xp">
+      <li data-cat="programme">
+        <button type="button" class="head" aria-expanded="false"><span class="when">October 2026</span><h3>Youth Ambassador, Global Green Growth Week 2026</h3><span class="org">Global Green Growth Institute (GGGI), Seoul</span><p class="sum">Selected to take part in an international programme on green growth, climate action and sustainable finance.</p><span class="plus" aria-hidden="true"></span></button>
+        <div class="more"><p>Engaged with government representatives, development professionals and youth participants.</p><p>Prepared analytical briefs summarising key discussions and recommendations, and content for programme communications.</p></div>
+      </li>
+      <li data-cat="programme">
+        <button type="button" class="head" aria-expanded="false"><span class="when">April &ndash; August 2026</span><h3>Programme Facilitator &amp; Co-Chair, English Committee</h3><span class="org">UN Youth Environmental Conference (UNYEC), WFUNA Seoul</span><p class="sum">Co-chaired the English Committee for a conference of 300+ young participants from 18 countries.</p><span class="plus" aria-hidden="true"></span></button>
+        <div class="more"><p>Supported dialogue on climate and water security, facilitated discussions and contributed to drafting youth resolutions.</p><p>Coordinated participants and logistics, and contributed to post-event reporting.</p></div>
+      </li>
+      <li data-cat="research">
+        <button type="button" class="head" aria-expanded="false"><span class="when">March 2026 &ndash; present &nbsp;&middot;&nbsp; September 2024 &ndash; January 2025</span><h3>Research Assistant and Capstone Researcher</h3><span class="org">Environmental Modelling Lab, SeoulTech</span><p class="sum">Water supply siting in Karnali Province, and water quality in the Bagmati River Basin.</p><span class="plus" aria-hidden="true"></span></button>
+        <div class="more"><p>See the <a href="#karnali">Karnali</a> and <a href="#bagmati">Bagmati</a> projects for methods and findings.</p></div>
+      </li>
+      <li data-cat="work">
+        <button type="button" class="head" aria-expanded="false"><span class="when">September 2025 &ndash; present</span><h3>Student Administrative Assistant</h3><span class="org">SeoulTech, Seoul</span><p class="sum">Records, enquiries and logistics for lectures and academic events.</p><span class="plus" aria-hidden="true"></span></button>
+        <div class="more"><p>Maintain administrative documents and records, respond to enquiries from students and faculty, and coordinate schedules, equipment and logistics.</p></div>
+      </li>
+      <li data-cat="research">
+        <button type="button" class="head" aria-expanded="false"><span class="when">June &ndash; August 2025</span><h3>Research Intern, GRIPS 2025</h3><span class="org">Zhejiang University, Hangzhou, China</span><p class="sum">Competitive, funded research internship on food supply chain losses and nitrogen emissions.</p><span class="plus" aria-hidden="true"></span></button>
+        <div class="more"><p>See the <a href="#grips">nitrogen emissions project</a> for methods and findings.</p></div>
+      </li>
+      <li data-cat="programme">
+        <button type="button" class="head" aria-expanded="false"><span class="when">February &ndash; May 2025</span><h3>Nepal&ndash;Germany Intercultural Collaboration Project</h3><span class="org">Engineers Without Borders (remote)</span><p class="sum">Sustainable school sanitation infrastructure in Nepal, with an international team.</p><span class="plus" aria-hidden="true"></span></button>
+        <div class="more"><p>Contributed to risk assessment, infrastructure asset mapping, project planning and budgeting.</p></div>
+      </li>
+      <li data-cat="programme">
+        <button type="button" class="head" aria-expanded="false"><span class="when">2023</span><h3>UNOSD Youth SDGs Summer Camp</h3><span class="org">Selected participant</span><p class="sum">A youth programme focused on the Sustainable Development Goals.</p><span class="plus" aria-hidden="true"></span></button>
+        <div class="more"><p>One of the UN SDG youth programmes that shaped how I work with people around climate action.</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="view" id="v-skills">
+  <div class="wrap page">
+    <p class="eyebrow">Skills &amp; tools</p>
+    <h1 class="page-title">What I can do, and where I used it</h1>
+    <p class="page-intro">Select a skill to see how I used it and which projects to look at.</p>
+    <div id="skill-groups"></div>
+    <div class="panel" id="skill-panel" aria-live="polite"></div>
+    <p class="note" style="margin-top:20px">Languages: English and Nepali (native), Korean (TOPIK Level 4), Hindi (conversational).</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="view" id="v-contact">
+  <div class="wrap page">
+    <p class="eyebrow">Contact</p>
+    <h1 class="page-title">Let&rsquo;s connect.</h1>
+    <p class="page-intro">Interested in environmental research, evidence-based development and sustainability initiatives.</p>
+    <ul class="contact-list">
+      <li><span>Email</span><div><a href="mailto:salaanasingh84@gmail.com">salaanasingh84@gmail.com</a></div></li>
+      <li><span>LinkedIn</span><div><a href="https://www.linkedin.com/in/salaanasingh/">linkedin.com/in/salaanasingh</a></div></li>
+      <li><span>GitHub</span><div><a href="https://github.com/salaana">github.com/salaana</a></div></li>
+      <li><span>Portfolio PDF</span><div><a href="https://drive.google.com/file/d/1ODoo4UAOSqmQiwBYUj6qdSPAl68kt37x/view">Research Portfolio 2026</a></div></li>
+      <li><span>Based in</span><div>Seoul, South Korea</div></li>
+    </ul>
+    <p class="closing">Open to research, environmental sustainability and international development opportunities.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap"><span>Salaana Singh Sampang &middot; Environmental Engineering &middot; Seoul, South Korea</span><button type="button" id="top">Back to top &uarr;</button></div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Enlarged figure">
+  <button type="button" id="lb-close">Close</button>
+  <img id="lb-img" alt="">
+</div>
+
+<script src="js/site.js"></script>
+</body>
+</html>
